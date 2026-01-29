@@ -1,10 +1,10 @@
 {
   "mappings": [
-    "/content/aem-boilerplate/:/",
-    "/content/aem-boilerplate/configuration:/.helix/config.json",
-    "/content/aem-boilerplate/metadata:/metadata.json"
+    "/content/saibul-universal-editor/:/",
+    "/content/saibul-universal-editor:/.helix/config.json",
+    "/content/saibul-universal-editor/metadata:/metadata.json"
   ],
   "includes": [
-    "/content/aem-boilerplate/"
+    "/content/saibul-universal-editor/"
   ]
 }
